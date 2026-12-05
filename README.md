@@ -503,4 +503,4 @@ Operating with an end-to-end processing latency of $\le 24.1\text{ ms}$ ($>40\te
 ## 📄 License & Attribution
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.  
-Developed by **B Nandini** and ** Arathi H M** and the **EyeSpeakAI Team**.
+Developed by **B Nandini** and **Arathi H M** and the **EyeSpeakAI Team**.
